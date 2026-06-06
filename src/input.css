@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.btn{
+    @apply bg-pink-500 px-9 py-3 rounded-md capitalize font-bold hover:opacity-80;
+}
+.card_btn{
+  @apply w-full px-9 py-3 bg-[#0F172A] rounded-md capitalize font-bold hover:bg-pink-500 ease-in duration-200;
+}
+.title{
+    @apply text-3xl md:text-4xl font-bold leading-snug;
+}
+.blob1{
+    @apply w-80 h-80  bg-gradient-to-b from-blue-950 to-blue-700 absolute top-0 -left-5 -z-10 blur-2xl opacity-30 overflow-hidden rounded-full;
+}
+.blob2{
+    @apply w-80 h-80  bg-gradient-to-b from-pink-600 to-fuchsia-400 absolute bottom-[-40px] right-0 -z-10 blur-2xl opacity-30 overflow-hidden rounded-full;
+}
+.user-text{
+    display: none;
+}
+.user-text.active-text{
+    display: block;
+    animation: moveup 1s linear forwards;
+}
+.user-pic{
+    transition: all 0.2s ease;
+}
+.user-pic.active-pic{
+    border:2px solid pink;
+}
+@keyframes moveup {
+    0%{
+        margin-top: 40px;
+        opacity: 0;
+    }
+    50%{
+        margin-top: 20px;
+        opacity: 0.1;
+    }
+    100%{
+        margin-top: 0px;
+        opacity: 1;
+    }
+}
+.card{
+    perspective: 1000px;
+      transform-style: preserve-3d;
+    
+}
+.front,
+.back{
+backface-visibility: hidden;
+transition: all 0.4s ease;
+}
+.front{
+    overflow:hidden;
+}
